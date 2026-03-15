@@ -1,0 +1,3 @@
+Ola, estou aprendendo C!
+Esta e a segunda linha.
+ok

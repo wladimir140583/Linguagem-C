@@ -1,0 +1,7 @@
+Linha 1: Aprendendo arquivos em C
+Linha 2: Sistemas Operacionais
+Linha 3: Entrada e Saida
+ok
+Agora deu certo!!!...
+Sera que agora vai?
+Simmmm foiiiii... deu certo.
